@@ -46,15 +46,15 @@
 ## 📂 Featured Projects
 
 ### 🔹 Project One
-Short description of your project.
+RecruitEase – HR Portal for Institute.
 
-**Tech Used:** React, Node.js, MongoDB  
+**Tech Used:**Spring Boot with REST API + Hibernate, React.js 
 GitHub Repo: https://github.com/yourusername/project-one
 
 ### 🔹 Project Two
-Short description of your project.
+B-Ride - Ride Sharing with Privacy Preservation, Trust, and Fair Payment Using Blockchain.
 
-**Tech Used:** Python, Django, PostgreSQL  
+**Tech Used:** ava, JDBC, MySQL, OOPs, SQL.
 GitHub Repo: https://github.com/yourusername/project-two
 
 ---
